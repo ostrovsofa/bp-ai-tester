@@ -11,6 +11,10 @@
 
   <artifactId>server</artifactId>
 
+  <properties>
+    <camunda.version>7.21.0</camunda.version>
+  </properties>
+
   <dependencies>
     <dependency>
       <groupId>org.springframework.boot</groupId>
@@ -28,16 +32,11 @@
       <version>2.1.22</version>
     </dependency>
 
-    <!-- Flowable BPMN parsing -->
+    <!-- BPMN parsing via Camunda model API (замена Flowable) -->
     <dependency>
-      <groupId>org.flowable</groupId>
-      <artifactId>flowable-bpmn-converter</artifactId>
-      <version>${flowable.version}</version>
-    </dependency>
-    <dependency>
-      <groupId>org.flowable</groupId>
-      <artifactId>flowable-bpmn-model</artifactId>
-      <version>${flowable.version}</version>
+      <groupId>org.camunda.bpm.model</groupId>
+      <artifactId>camunda-bpmn-model</artifactId>
+      <version>${camunda.version}</version>
     </dependency>
 
     <!-- Validation -->
