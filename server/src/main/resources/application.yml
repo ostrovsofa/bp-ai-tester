@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  main:
+    web-application-type: reactive
+  codec:
+    max-in-memory-size: 10MB
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+# Dev CORS
+app:
+  cors:
+    allowed-origins: "http://localhost:5173"
